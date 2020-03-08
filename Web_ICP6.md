@@ -27,5 +27,17 @@ Note: You must use the Angular (not the AngularJS)
 > **CODE:**
 > ***
 
-Created a Developers Account for Foursquare API and EDAMAM API
+**Created a Developers Account for Foursquare API and EDAMAM API**
+
+Code:
+
+![code1](https://user-images.githubusercontent.com/47010164/76155270-5fbd3480-60af-11ea-80bf-9b73b3bc8744.PNG)
+
+> **Output:**
+> ***
+
+
+![output1](https://user-images.githubusercontent.com/47010164/76155273-6e0b5080-60af-11ea-965b-0219c81659a9.PNG)
+
+Conclusion:
 
