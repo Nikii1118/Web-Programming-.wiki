@@ -52,6 +52,10 @@ book.js
 **Updated values of the book**
 ![output6](https://user-images.githubusercontent.com/47010164/76154821-790eb280-60a8-11ea-95d1-6e59217287e8.PNG)
 
+> **Conclusion**
+> ***
+We perform the update and delete operations on books using mongodb,node.js and angular on given library Management Dataset.
+
 
 
  
