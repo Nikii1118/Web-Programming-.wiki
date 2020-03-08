@@ -40,4 +40,4 @@ Code:
 ![output1](https://user-images.githubusercontent.com/47010164/76155273-6e0b5080-60af-11ea-965b-0219c81659a9.PNG)
 
 Conclusion:
-
+Came to know how to call the API and displays the results using Html, css and Angular
