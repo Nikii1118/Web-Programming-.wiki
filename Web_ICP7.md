@@ -21,7 +21,8 @@ In the above use case, implement update and delete functionality (user should ab
 
 Deletion of Book:
 
-
+![CODE1](https://user-images.githubusercontent.com/47010164/76154884-68ab0780-60a9-11ea-8355-d6bedd60ecdc.PNG)
+![code2](https://user-images.githubusercontent.com/47010164/76154886-69439e00-60a9-11ea-8aad-340399b7c31c.PNG)
 ![routers_book](https://user-images.githubusercontent.com/47010164/76154813-6ac09680-60a8-11ea-9b8c-8fbcc46e2de7.PNG)
 ![output1](https://user-images.githubusercontent.com/47010164/76154814-6bf1c380-60a8-11ea-96ac-1469e08c0289.PNG)
 ![output2](https://user-images.githubusercontent.com/47010164/76154815-6dbb8700-60a8-11ea-92f5-dc435921d210.PNG)
