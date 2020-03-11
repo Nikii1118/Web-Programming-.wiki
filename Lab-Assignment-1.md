@@ -24,3 +24,8 @@ The Tools used are:
 2. Google Knowledge GraphSearch API
 
 Q1. 
+
+> **Code**
+> ***
+
+
