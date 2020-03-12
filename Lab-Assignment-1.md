@@ -104,3 +104,24 @@ Then drop button will shows. If the user hit drop then the open seat will get ba
 
 
 ### SNAKE-GAME USING ANGULAR
+
+> **CODE:**
+> ***
+
+**htmlfile**
+![snake-1](https://user-images.githubusercontent.com/47010164/76540945-dd3ac900-6450-11ea-9a23-af3719e2d06f.PNG)
+
+**typescipt files**
+
+![snake-2](https://user-images.githubusercontent.com/47010164/76540949-de6bf600-6450-11ea-9710-08e4de747201.PNG)
+
+![snake-3](https://user-images.githubusercontent.com/47010164/76540954-df048c80-6450-11ea-829d-5b4d7414aeaf.PNG)
+
+> **OUTPUT**
+> ***
+
+![lab1q2](https://user-images.githubusercontent.com/47010164/76540961-e166e680-6450-11ea-955d-ff103cbd95a6.PNG)
+![lab1q21](https://user-images.githubusercontent.com/47010164/76540966-e2981380-6450-11ea-92cc-c40381da7f60.PNG)
+![2020-03-11 (2)](https://user-images.githubusercontent.com/47010164/76540973-e461d700-6450-11ea-94c5-92ea7377a0d4.png)
+![2020-03-11 (3)](https://user-images.githubusercontent.com/47010164/76540977-e62b9a80-6450-11ea-8127-bcf760afeb0a.png)
+![2020-03-11 (1)](https://user-images.githubusercontent.com/47010164/76540983-e6c43100-6450-11ea-9442-145581eea4ae.png)
