@@ -38,3 +38,66 @@ Q1. Creating a MOOC web application using HTML,CSS AND JAVASCRIPT
 ![CourseScriptJS](https://user-images.githubusercontent.com/47010164/76535588-1c651c00-6449-11ea-9dbc-78dfe97bf9bd.png)
 ![EnrollmentHtml](https://user-images.githubusercontent.com/47010164/76535597-1ec77600-6449-11ea-9b1b-0cd813eac644.png)
 
+> **OUTPUT:**
+
+> ***
+
+First Screenshot for the Home page of the Web-App
+
+Login/Registration:
+
+Two options showing, to login to an existing account and to Register the account if it’s your first time. When the user will click on the button it will take the user to the login page.
+
+![1](https://user-images.githubusercontent.com/47010164/76536396-4bc85880-644a-11ea-9a2e-2a8afd610352.png)
+
+The login page will have two options also, login if you already have an account. And registration if it’s your first time.
+
+![2](https://user-images.githubusercontent.com/47010164/76536399-4cf98580-644a-11ea-8f2a-abdf7604e525.png)
+
+If the user is not in the system, the system will show “Invalid login, Try again”
+
+![3](https://user-images.githubusercontent.com/47010164/76536403-4e2ab280-644a-11ea-9231-5c4bf6a156e1.png)
+
+When the user is not in the system, they can type their email and their password. Then they hit on Registration. They system will register the email and the system will show “ Thank You for Registering Your Email”
+
+![4](https://user-images.githubusercontent.com/47010164/76536413-4f5bdf80-644a-11ea-9c50-42a3f58ac713.png)
+
+When you the user register and login, they can hit on home button then the registration page will open then they can investigate the courses that they website provide. They can fill the blank and they system will find the open classes.
+
+
+![5](https://user-images.githubusercontent.com/47010164/76536417-52ef6680-644a-11ea-941f-da86f501f32e.png)
+
+After they hit search, they will see the available courses that they can enroll in.
+
+![6](https://user-images.githubusercontent.com/47010164/76536420-54b92a00-644a-11ea-834e-9537da1e3021.png)
+
+If the user will hit on the course it will see the description of the course and the time and there is URL can take you to the enrollment page
+
+![7](https://user-images.githubusercontent.com/47010164/76536533-79ad9d00-644a-11ea-81ce-7bff653b21a2.png)
+![8](https://user-images.githubusercontent.com/47010164/76536537-7adeca00-644a-11ea-85e3-05c9837befb1.png)
+
+There is a nav bar they can show the department as it shows down and a list can dropdown. When you hit on the course name it will take the user to enrollment page as it did up there when it opens the enrollment for computer science.
+
+
+![9](https://user-images.githubusercontent.com/47010164/76536548-7dd9ba80-644a-11ea-9463-8468e3a9cded.png)
+
+
+![10](https://user-images.githubusercontent.com/47010164/76536559-83370500-644a-11ea-8a5a-35e4b85cefd5.png)
+
+When the user hit on “about” on the nav bar, it will take them to the “about page” where it has the contact like Facebook, Instagram and twitter. Each icon will take you to their URL 
+
+
+![11](https://user-images.githubusercontent.com/47010164/76536577-87632280-644a-11ea-909b-0f59f0b5a3ae.png)
+
+Enrollment course will also let the user to hit on Enroll, and show the capacity of the class.
+
+![12](https://user-images.githubusercontent.com/47010164/76536585-8b8f4000-644a-11ea-933e-b887b8fbf807.png)
+
+If the user hit Enroll, the open seat will change, and the user will get a message “you successfully enrolled”
+
+
+![13](https://user-images.githubusercontent.com/47010164/76536600-9053f400-644a-11ea-8b86-3644956358d3.png)
+
+Then drop button will shows. If the user hit drop then the open seat will get back to what it was and the user will have a message “you are no longer enroll in this course” and enroll button will shows again.
+
+![14](https://user-images.githubusercontent.com/47010164/76536617-9518a800-644a-11ea-82af-69ff2b75dee8.png)
