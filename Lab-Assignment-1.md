@@ -23,7 +23,7 @@ The Tools used are:
 1. Webstorm 
 2. Google Knowledge GraphSearch API
 
-Q1. Creating a MOOC web application using HTML,CSS AND JAVASCRIPT 
+### Creating a MOOC web application using HTML,CSS AND JAVASCRIPT 
 
 > **Code**
 > ***
@@ -101,3 +101,6 @@ If the user hit Enroll, the open seat will change, and the user will get a messa
 Then drop button will shows. If the user hit drop then the open seat will get back to what it was and the user will have a message “you are no longer enroll in this course” and enroll button will shows again.
 
 ![14](https://user-images.githubusercontent.com/47010164/76536617-9518a800-644a-11ea-82af-69ff2b75dee8.png)
+
+
+### SNAKE-GAME USING ANGULAR
