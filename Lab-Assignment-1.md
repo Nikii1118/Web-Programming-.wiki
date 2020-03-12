@@ -132,5 +132,27 @@ We are displaying the details about the people.
 
 > **Code:**
 > ***
+**Steps:**
 
+1) Create an account of google
 
+2) Create a project
+
+3) Get a google Knowledge search API
+
+4) Call the API and get the data in JSON format
+
+5) Accessing the JSON through famous people name.
+
+![code-3](https://user-images.githubusercontent.com/47010164/76541860-348d6900-6452-11ea-96a6-906eb265d40b.PNG)
+
+> **OUPUT**
+> ***
+
+![lab-31](https://user-images.githubusercontent.com/47010164/76541868-36572c80-6452-11ea-9ec6-d4e77df1983d.PNG)
+![lab21](https://user-images.githubusercontent.com/47010164/76541869-37885980-6452-11ea-83a1-9d4d9e7ab330.PNG)
+
+> **Conclusion**
+> ***
+
+Implemented the Multipage Course enrolment website using HTML, CSS, and javascript. Learn how to build the games using angular and how to use the API effectively.
