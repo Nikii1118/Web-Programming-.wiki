@@ -1,4 +1,5 @@
 CLASS ID -10 Nikita Goyal
+
 Class ID-2 Maryam Alkhabiet
 
 > **Introduction**
@@ -10,7 +11,7 @@ HTML, CSS, JAVASCRIPT, ANGULAR and calling the API.
 > ***
 To become familiar with the concepts of web-Programming the following tasks has been assigned:
 
-1. Multi-Page Responsive Website: Massive open online course (MOOC) webapplication 
+1. Multi-Page Responsive Website: Massive open online course (MOOC) web application 
 
 2. Develop a basic Snake game with Angular
 
