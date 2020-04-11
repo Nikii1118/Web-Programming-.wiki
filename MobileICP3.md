@@ -51,7 +51,7 @@ The main activity should be a list of earthquakes with information as shown belo
 > **OUTPUT**
 > ***
 
-**Earthquake APP**
+### Earthquake APP
 
 **1. Showing list of earthquakes**
 
