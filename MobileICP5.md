@@ -15,6 +15,14 @@ Class Id-10
 
 deleting employee or employer details
 
+![sqlite1](https://user-images.githubusercontent.com/47010164/80294297-db417680-872d-11ea-8444-8e59e130597c.PNG)
+![sqlite2](https://user-images.githubusercontent.com/47010164/80294298-e09ec100-872d-11ea-9124-3938da9216c4.PNG)
+![sqlite3](https://user-images.githubusercontent.com/47010164/80294299-e1375780-872d-11ea-9cc0-5bc9c06c9d50.PNG)
+![sqlite4](https://user-images.githubusercontent.com/47010164/80294301-e4cade80-872d-11ea-8add-1cc9ebe41946.PNG)
+![sqlite5](https://user-images.githubusercontent.com/47010164/80294305-e694a200-872d-11ea-8803-0eaf80065332.PNG)
+![sqlite6](https://user-images.githubusercontent.com/47010164/80294311-e85e6580-872d-11ea-8084-d5013ec3af6d.PNG)
+![updating1](https://user-images.githubusercontent.com/47010164/80294315-ed231980-872d-11ea-9192-d10b5ead0417.PNG)
+![updatingemployee](https://user-images.githubusercontent.com/47010164/80294317-ef857380-872d-11ea-9c9a-73bde7c9a5f0.PNG)
 
 
 
