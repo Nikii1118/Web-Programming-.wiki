@@ -15,6 +15,12 @@ Class Id-10
 
 deleting employee or employer details
 
+
+![firebase1](https://user-images.githubusercontent.com/47010164/80294213-979a3d00-872c-11ea-9b57-720479144858.PNG)
+![firebase2](https://user-images.githubusercontent.com/47010164/80294215-99640080-872c-11ea-9bd1-137f089fa208.PNG)
+![firebase3](https://user-images.githubusercontent.com/47010164/80294217-9b2dc400-872c-11ea-9095-a671ad950594.PNG)
+![firebase4](https://user-images.githubusercontent.com/47010164/80294218-9e28b480-872c-11ea-8186-7f91536a5075.PNG)
+
 Updating employee details
 
 ### Firebase:
