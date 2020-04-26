@@ -13,10 +13,14 @@ Class Id-10
 
 2.Add the following functionality to the app:
 
+deleting employee or employer details
+
+Updating employee details
+
 Search for Employer:
 
 
-deleting employee or employer details
+
 
 ![sqlite1](https://user-images.githubusercontent.com/47010164/80294297-db417680-872d-11ea-8444-8e59e130597c.PNG)
 ![sqlite2](https://user-images.githubusercontent.com/47010164/80294298-e09ec100-872d-11ea-9124-3938da9216c4.PNG)
@@ -30,7 +34,6 @@ Search for Employer:
 
 
 
-Updating employee details
 
 ### Firebase:
 
