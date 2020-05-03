@@ -31,3 +31,8 @@ private SharedPreferences preferences; private SharedPreferences.Editor editor;p
 
 **OUTPUT**
 
+![nikita 1](https://user-images.githubusercontent.com/47010164/80897547-7fdc2f00-8cbf-11ea-8608-d6367efd2363.png)
+
+
+![Nikita2](https://user-images.githubusercontent.com/47010164/80897548-84a0e300-8cbf-11ea-8884-807dce0670ab.png)
+
