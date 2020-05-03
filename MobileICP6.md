@@ -28,3 +28,6 @@ private SharedPreferences preferences; private SharedPreferences.Editor editor;p
 8. When the user asks the following questions, appropriate answers should be given:
 
 ![Capture](https://user-images.githubusercontent.com/47010164/80866009-06f2be00-8c52-11ea-891b-721639a4bb0e.PNG)
+
+**OUTPUT**
+
