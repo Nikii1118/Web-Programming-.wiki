@@ -31,7 +31,8 @@ private SharedPreferences preferences; private SharedPreferences.Editor editor;p
 
 **OUTPUT**
 
-![speech](https://user-images.githubusercontent.com/47010164/80897997-f9761c00-8cc3-11ea-91f2-0c7943497be5.PNG)
+![speech1](https://user-images.githubusercontent.com/47010164/80898066-91740580-8cc4-11ea-9cbe-95ff56d1ab6a.PNG)
+
 
 ![nikita 1](https://user-images.githubusercontent.com/47010164/80897547-7fdc2f00-8cbf-11ea-8608-d6367efd2363.png)
 
