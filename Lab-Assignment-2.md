@@ -4,5 +4,6 @@ Class ID-2 Maryam Alkhabiet
 
 > **Introduction**
 > ***
-This lab assignment introduces us to Android programming, how can we connect it to database, firebase and call API in java.
+This lab assignment introduces us to Android programming, how can we connect it to the database, firebase, and call API in java.
+
 
