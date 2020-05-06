@@ -8,4 +8,5 @@ This lab assignment introduces us to Android programming, how can we connect it 
 
 > **Objective**
 > ***
+To become familiar with the concepts of Android programming, the following task has been assigned:
 
