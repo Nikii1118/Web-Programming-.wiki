@@ -121,3 +121,7 @@ We have used the BBC sports API and Google Maps API to show the location and new
 **Opening the saved file**
 
 ![save6](https://user-images.githubusercontent.com/47010164/81634243-2fa65080-93d4-11ea-8419-7036cdbace0c.PNG)
+
+> **Conclusion**
+
+> ***
