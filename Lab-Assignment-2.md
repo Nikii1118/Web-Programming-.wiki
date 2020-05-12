@@ -20,10 +20,42 @@ To become familiar with the concepts of Android programming, the following task 
 > **Code**
 > ***
 
+**MainActivity.java**
+
+![log6code](https://user-images.githubusercontent.com/47010164/81635162-2322f780-93d6-11ea-8be4-7e9abef9262a.PNG)
+
+**UserProfile.java**
+
+![log7code](https://user-images.githubusercontent.com/47010164/81635170-25855180-93d6-11ea-8db8-9cd2bd0727c3.PNG)
+
+**Display.java**
+
+![log8code](https://user-images.githubusercontent.com/47010164/81635172-27e7ab80-93d6-11ea-9c18-2bf44ffa6bb7.PNG)
+
 For this, we have used a Facebook login.
 > **Output**
 
 > ***
+
+**Login**
+
+![log2](https://user-images.githubusercontent.com/47010164/81635111-0090de80-93d6-11ea-80ed-69dd9057d280.PNG)
+
+**Welcome page**
+
+![log3](https://user-images.githubusercontent.com/47010164/81635115-025aa200-93d6-11ea-82f5-be02115b9d10.PNG)
+
+**Logout**
+
+![log1](https://user-images.githubusercontent.com/47010164/81635108-ff5fb180-93d5-11ea-8ea9-8a0c504a12ca.PNG)
+
+**Social Login**
+
+![log4](https://user-images.githubusercontent.com/47010164/81635118-04bcfc00-93d6-11ea-982c-ed1ee8009b26.PNG)
+
+![log5](https://user-images.githubusercontent.com/47010164/81635119-071f5600-93d6-11ea-81c8-24c10c1c6c82.PNG)
+
+![1 png](https://user-images.githubusercontent.com/47010164/81635124-0d153700-93d6-11ea-826c-778f6c6401e7.jpeg)
 
 > **TASK-2**
 > ***
