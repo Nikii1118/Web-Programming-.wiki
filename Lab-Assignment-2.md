@@ -116,6 +116,7 @@ We have used the BBC sports API and Google Maps API to show the location and new
 ![save4](https://user-images.githubusercontent.com/47010164/81634225-2917d900-93d4-11ea-8b3e-4508064967ef.PNG)
 
 **Storage Page saving the file**
+
 ![save5](https://user-images.githubusercontent.com/47010164/81634233-2c12c980-93d4-11ea-831d-90ed0af94736.PNG)
 
 **Opening the saved file**
@@ -125,3 +126,5 @@ We have used the BBC sports API and Google Maps API to show the location and new
 > **Conclusion**
 
 > ***
+
+This lab assignment taught us how to access firebase and various API in mobile programming.
