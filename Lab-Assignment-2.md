@@ -128,3 +128,4 @@ We have used the BBC sports API and Google Maps API to show the location and new
 > ***
 
 This lab assignment taught us how to access firebase and various API in mobile programming.
+
